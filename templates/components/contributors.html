@@ -1,0 +1,36 @@
+{% component contributors(contributors) %}
+    {% for c in contributors %}
+        <div class="ui card">
+            <div class="content">
+                <div class="center aligned header">@{{ c.name }}</div>
+                <div class="center aligned meta">
+                    {% for name, link in c.links %}
+                        {# special links for social websites with icons #}
+                        {% if name == "twitter" or name == "github" %}
+                            <a href="https://{{name}}.com/{{link}}" aria-label="{{name}} link for {{ c.name }}">
+                                <i class="{{name}} icon large"></i>
+                            </a>
+                        {% elif name == "home" %}
+                            <a href="{{link}}" aria-label="Website link for {{ c.name }}">
+                                <i class="{{name}} icon large"></i>
+                            </a>
+                        {# any other website #}
+                        {% else %}
+                            <a href="{{link}}" title="{{name}} link for {{ c.name }}">
+                                <i class="world icon large"></i>
+                            </a>
+                        {% endif %}
+                    {% endfor %}
+
+                    <p>{{ c.about }}</p>
+                </div>
+
+                {% if c.description %}
+                    <div class="center aligned description">
+                        {{ c.description | safe }}
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    {% endfor %}
+{% endcomponent contributors %}

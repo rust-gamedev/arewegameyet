@@ -1,6 +1,4 @@
 {% extends "master.html" %}
-{% import "macros.html" as macros %}
-{% import "categories/macros.html" as category_macros %}
 
 {#
     a collection of crates, used to be "categories".  However, with Zola, categories implies
@@ -35,18 +33,8 @@
 
 {% set config = load_data(path = "content/" ~ section.path ~ "data.toml", format="toml") %}
 
-{% set crates = [] %}
-{% set archived = [] %}
-
-{% for item in config.items %}
-    {% if item.categories is containing(page.slug) %}
-        {% if item.archived %}
-            {% set_global archived = archived | concat(with=item) %}
-        {% else %}
-            {% set_global crates = crates | concat(with=item) %}
-        {% endif %}
-    {% endif %}
-{% endfor %}
+{% set crates = [item for item in config.items if item.categories is containing(pat=page.slug) and not item.archived] %}
+{% set archived = [item for item in config.items if item.categories is containing(pat=page.slug) and item.archived] %}
 
 <section id="crates-section">
     <h2 class="ui horizontal divider small header">
@@ -80,7 +68,7 @@
 
             <ul class="ui card-grid nolist {{ columns }}">
                 {% for item in crates %}
-                    {{ category_macros::info(item=item, section=section) }}
+                    {{ <category_info item section /> }}
                 {% endfor %}
             </ul>
         </div>
@@ -105,7 +93,7 @@
 
                 <ul class="ui card-grid nolist {{ columns }}">
                     {% for item in archived %}
-                        {{ category_macros::info(item=item, section=section, archived=true) }}
+                        {{ <category_info item section archived={true} /> }}
                     {% endfor %}
                 </ul>
             </div>

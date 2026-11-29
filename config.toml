@@ -8,13 +8,8 @@ base_url = "https://arewegameyet.rs/"
 compile_sass = true
 
 # Configure the Markdown rendering
-[markdown]
-# Whether to do syntax highlighting
-highlight_code = true
-highlight_theme = "base16-ocean-dark"
-
-# Whether to build a search index to be used later on by a JavaScript library
-build_search_index = true
+[markdown.highlighting]
+theme = "one-dark-pro"
 
 [extra]
 # Put all your custom variables here
