@@ -1,0 +1,41 @@
+{% component category_list(section) %}
+    <h3 class="ui horizontal divider small header">
+        <a href="#{{ section.title | slugify }}" id="{{ section.title | slugify }}">
+            <i class="icon big {{ section.extra.icon }}"></i>
+            {{ section.title }}
+        </a>
+    </h3>
+
+    <div class="ui vertical stripe">
+        {% if section.description %}
+            <div class="ui text container">
+                <p>{{ section.description }}</p>
+            </div>
+        {% endif %}
+
+        <div class="ui container">
+            <div class="ui four card-grid">
+                {% set data = load_data(path="content/" ~ section.path ~ "data.toml") %}
+
+                {% for category in section.pages | sort(attribute="title") %}
+                    {# This isn't very pretty/efficient, but it's about as good as we can do with Zola's current feature set #}
+                    {% set count = [item for item in data.items if item.categories is containing(pat=category.slug)] | length %}
+
+                    <a class="ui card" href="{{ category.permalink }}">
+                        <div class="content">
+                            <div class="header">{{ category.title }}</div>
+                            <div class="description">{{ category.description }}</div>
+                        </div>
+                        <div class="extra content">
+                            <i class="icon {{ section.extra.icon }}"></i>
+                            {{ count }} {{ count | pluralize(singular=section.extra.single, plural=section.extra.plural) }}
+                        </div>
+                        <div class="ui bottom primary attached button">
+                            Browse
+                        </div>
+                    </a>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+{% endcomponent category_list %}
