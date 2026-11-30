@@ -499,6 +499,13 @@ categories = ["tools"]
 archived = true
 
 [[items]]
+name = "Fanalor Engine"
+description = "A 2D game engine in Rust on wgpu and winit, with a first-party editor, native and web export, and multiplayer."
+categories = ["engines", "2drendering"]
+repository_url = "https://github.com/Fanalor-Labs/Fanalor-Engine"
+homepage_url = "https://fanalor.dev/Fanalor-Engine/"
+
+[[items]]
 name = "fbxcel-dom"
 source = "crates"
 categories = ["3dformatloaders"]
