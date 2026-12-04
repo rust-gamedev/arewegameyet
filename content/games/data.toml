@@ -531,6 +531,14 @@ repository_url = "//github.com/aochagavia/rocket"
 image = "/assets/img/rocket.png"
 
 [[items]]
+name = "Rookie Pool"
+description = "Browser pool and snooker with a shot solver written in Rust and compiled to WebAssembly."
+categories = ["simulation", "released"]
+image = "/assets/img/rookie-pool-american-8-ball.webp"
+homepage_url = "https://rookie-pool.pages.dev/"
+repository_url = "https://github.com/dijedontahiri/rookie-pool"
+
+[[items]]
 name = "Rostige Schlange"
 description = "Rostige Schlange (\"Rusty Snake\" in German apparently) is a small snake clone, using OpenGL for rendering"
 categories = ["action"]
