@@ -1,5 +1,4 @@
 {% extends 'master.html' %} 
-{% import "macros.html" as macros %}
 
 {% block masthead %}
 <h1 class="ui inverted header">
@@ -69,17 +68,17 @@
 
 <section>
     {% set ecosystem = get_section(path="ecosystem/_index.md") %}
-    {{ macros::category_list(section=ecosystem) }}
+    {{ <category_list section={ecosystem} /> }}
 </section>
 
 <section>
     {% set games = get_section(path="games/_index.md") %}
-    {{ macros::category_list(section=games) }}
+    {{ <category_list section={games} /> }}
 </section>
 
 <section>
     {% set resources = get_section(path="resources/_index.md") %}
-    {{ macros::category_list(section=resources) }}
+    {{ <category_list section={resources} /> }}
 </section>
 
 <section>
@@ -100,7 +99,7 @@
         <div class="ui container">
             <div class="ui three card-grid">
                 {% set data = load_data(path="content/contributors/data.toml") %}
-                {{ macros::contributors(contributors=data.contributors) }} 
+                {{ <contributors contributors={data.contributors} /> }}
 
                 <div class="ui card">
                     <div class="content">
