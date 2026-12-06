@@ -120,6 +120,11 @@ source = "crates"
 categories = ["audio"]
 
 [[items]]
+name = "avian3d"
+source = "crates"
+categories = ["physics"]
+
+[[items]]
 name = "balaurengine/balaur"
 description = "A deterministic 2D and 3D game engine with Rune scripting, Rapier physics and a built-in editor"
 source = "github"
