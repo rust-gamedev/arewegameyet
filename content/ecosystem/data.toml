@@ -936,6 +936,11 @@ source = "crates"
 categories = ["scripting"]
 
 [[items]]
+name = "lidgren"
+source = "crates"
+categories = ["networking"]
+
+[[items]]
 name = "lightyear"
 source = "crates"
 categories = ["networking"]
