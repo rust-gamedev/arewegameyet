@@ -1106,6 +1106,13 @@ source = "crates"
 categories = ["3dformatloaders"]
 
 [[items]]
+name = "Motion SDK"
+description = "Open-source 3D engine in Rust on wgpu. Scenes are typed TypeScript, renders are deterministic, and it runs natively or in the browser on WebGPU and WebGL2. Physics, Gaussian splats, glTF and skinned rigs."
+categories = ["engines", "3drendering"]
+repository_url = "https://github.com/brainfish-ai/motion"
+homepage_url = "https://motionsdk.dev"
+
+[[items]]
 name = "mun-lang/mun"
 source = "github"
 categories = ["scripting"]
