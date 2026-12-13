@@ -1556,6 +1556,12 @@ categories = ["3dformatloaders"]
 archived = true
 
 [[items]]
+name = "Rust Crowd Manager"
+description = "High-performance multithreaded 3D crowd simulation and management extension for Godot 4, written in Rust, with individual and batch agent control from GDScript."
+categories = ["ai", "tools"]
+repository_url = "https://github.com/aleksandrovskoye/godot-rust-crowd-manager"
+
+[[items]]
 name = "Rust-GPU/rust-gpu"
 source = "github"
 categories = ["shader"]
