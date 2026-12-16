@@ -308,6 +308,14 @@ repository_url = "//github.com/Ratysz/ludumdare42"
 image = "/assets/img/its-not-cool.png"
 
 [[items]]
+name = "KChess"
+description = "A desktop chess app for Windows, macOS and Linux: play Stockfish or rated games on Lichess, review games with Stockfish and train with Lichess puzzles. Built with GPUI."
+categories = ["strategy", "released"]
+homepage_url = "https://ketansingrole.github.io/KChess/"
+repository_url = "https://github.com/ketansingrole/KChess"
+image = "/assets/img/kchess.jpg"
+
+[[items]]
 name = "Kiomet.com"
 description = "An online, real-time strategy game in which you expand your territory by capturing and upgrading towers."
 categories = ["strategy", "released"]
