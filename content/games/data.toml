@@ -574,6 +574,14 @@ repository_url = "//github.com/itadinanta/rust-oids"
 image = "/assets/img/rustoids.png"
 
 [[items]]
+name = "rustcraft"
+description = "A free voxel sandbox game built with Bevy: survival, space travel, WebAssembly mods and online multiplayer. Runs on desktop, mobile and in the browser."
+categories = ["open-world", "released"]
+homepage_url = "https://rustcraft.dev/"
+repository_url = "https://github.com/rustcraft-dev/rustcraft"
+image = "/assets/img/rustcraft.webp"
+
+[[items]]
 name = "Rusted Ruins"
 description = "An extensible open world rogue like game with pixel art"
 categories = ["open-world", "rpg"]
