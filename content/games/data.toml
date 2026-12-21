@@ -80,6 +80,14 @@ repository_url = "//github.com/K4ugummi/carambolage"
 image = "/assets/img/carambolage.jpg"
 
 [[items]]
+name = "Cavaria"
+description = "A 2D mining and colony game. Dig deep, build a base and lead a small crew of miners in an endless world, alone or with friends."
+categories = ["simulation", "open-world"]
+repository_url = "//github.com/svviitzerland/Cavaria"
+homepage_url = "//svviitzerland.github.io/Cavaria"
+image = "/assets/img/cavaria.jpg"
+
+[[items]]
 name = "Cavern Run"
 description = "A single-screen cave platformer: gather the ore in twenty caverns before your air runs out, past crumbling ledges, belts and patrolling guardians. Written from scratch in Rust and played in the browser through WebAssembly, with procedural vector art, synthesised sound and a high-score table checked by replaying each run on the server."
 categories = ["platformer", "released"]
