@@ -154,6 +154,11 @@ source = "crates"
 categories = ["ecs"]
 
 [[items]]
+name = "bevy_ferracotta"
+source = "crates"
+categories = ["animation", "mesh", "procgen", "tools"]
+
+[[items]]
 name = "bgfx-rs"
 source = "crates"
 categories = ["3drendering"]
@@ -512,6 +517,11 @@ categories = ["2drendering"]
 name = "fermium"
 source = "crates"
 categories = ["2drendering"]
+
+[[items]]
+name = "ferracotta"
+source = "crates"
+categories = ["animation", "mesh", "procgen", "tools"]
 
 [[items]]
 name = "feuclide"
