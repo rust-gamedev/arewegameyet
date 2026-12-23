@@ -303,6 +303,12 @@ source = "crates"
 categories = ["audio"]
 
 [[items]]
+name = "crater-mesh"
+source = "crates"
+categories = ["mesh"]
+homepage_url = "https://crater.uverse.dev"
+
+[[items]]
 name = "crayon"
 source = "crates"
 categories = ["engines"]
