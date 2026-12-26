@@ -946,6 +946,11 @@ source = "crates"
 categories = ["physics"]
 
 [[items]]
+name = "lofnyy/swarmpatch"
+source = "github"
+categories = ["tools"]
+
+[[items]]
 name = "loremaster"
 source = "crates"
 categories = ["tools"]
