@@ -182,6 +182,13 @@ homepage_url = "//tryjumping.com/dose-response-roguelike/"
 image = "/assets/img/dose-response.png"
 
 [[items]]
+name = "Dusk Lord Online"
+description = "A medieval fantasy MMORPG with guild halls, a living economy and generated dungeons. Built in Rust on a custom Vulkan engine that generates almost every mesh and texture at runtime."
+categories = ["rpg", "released"]
+homepage_url = "https://store.steampowered.com/app/5417560/Dusk_Lord_Online/"
+image = "/assets/img/dusk-lord-online.jpg"
+
+[[items]]
 name = "Dwarf World"
 description = "World's most acurate dwarven simulation."
 categories = ["simulation", "strategy"]
