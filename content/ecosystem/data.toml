@@ -308,6 +308,13 @@ source = "crates"
 categories = ["engines"]
 
 [[items]]
+name = "crela-license"
+description = "Offline license check at startup for paid Rust games sold on the Crela marketplace"
+source = "crates"
+categories = ["tools"]
+homepage_url = "https://crela.io/docs?ref=listing-arewegameyet#sdk-marker"
+
+[[items]]
 name = "crevice"
 source = "crates"
 categories = ["shader"]
