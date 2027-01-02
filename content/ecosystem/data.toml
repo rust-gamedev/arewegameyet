@@ -1697,6 +1697,14 @@ source = "crates"
 categories = ["engines", "tools"]
 
 [[items]]
+name = "SpaceCorps/Space3d"
+source = "github"
+description = "Rust 3D game engine with a scene editor, wgpu rendering and fixed-tick gameplay tests that run headlessly with cargo test."
+categories = ["engines"]
+repository_url = "https://github.com/SpaceCorps/Space3d"
+homepage_url = "https://space3d.dev/"
+
+[[items]]
 name = "spaik"
 source = "crates"
 categories = ["scripting"]
